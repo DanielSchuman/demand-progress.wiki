@@ -3,7 +3,7 @@ This is a repository of data sets created by the Demand Progress open government
 ## Appropriations Resources
 
 * **Demand Progress’s FY 2020 [Requested Appropriations](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf)**
-* **Demand Progress’s FY 2019 Requested Appropriations**
+* **Demand Progress’s FY 2019 [Requested Appropriations](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2019_Appropriations_Requests.pdf)**
 
 ## Budget Resources:
 ### Federal Government
