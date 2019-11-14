@@ -18,10 +18,14 @@ This is a repository of data sets created by the Demand Progress open government
 ## Congressional Budget Justifications:
 * **Federal Government Budget Justifications for Fiscal Years 2018 & 2019**: Federal government agencies submit requests to Congress that lay out where appropriated funds will go. We built a database of these documents for 456 federal agencies. ([Last updated 03/04/2019](https://docs.google.com/spreadsheets/d/1aI2q4klCYIs1o3y0oQfiFALcdSTSX29peJrkIiFoUgU/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/Congressional_Budget_Justification_Repository)).
 
+## Co-Sponsor Analysis:
 * **House Bill Inventory, 106th-114th Congresses**: Building on data from GovTrack.us, this data set includes information about every House bill from the 106th to 114th Congresses, including the number of co-sponsors, the bill status, and whether bills are "substantive" or "non-substantive". ([Last updated 09/25/2018](https://docs.google.com/spreadsheets/d/1fyBFZeXCkmLjRyfe8cXn7dBq2M5QZ_6f0Ih1kAvL5kk/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Bills_Inventory_106th_-_114th_Congress.xlsx)).
+
 ## Legislative Branch Agency Data:
 * **Capitol Police Arrest Summary Data December 2018-present and Officer Complaint Data FY 2009-FY 2018**: Each week the USCP post an arrest summary pdf which we convert into a dataset. ([Last updated 05/09/2019](https://docs.google.com/spreadsheets/d/1LvwDA3ELa-GuYP0rOY-QsG4RL3CSMVRt-a_VZ8wVZjw/)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/US_Capitol_Police_Arrest_Summary__Complaint_Data.xlsx)).
+
 * **House Inspector General Reports, 1995-2018**: The House Inspector General (IG) no longer publishes reports online and has removed historical IG reports from its website. We've created an inventory of all the House IG reports we could find from 1995-2018. ([Last updated 11/02/2018](https://docs.google.com/spreadsheets/d/1Ms9hyXC2A-uUPjh5Y0alF0OkQHnND43ZEcxFtslP5ek/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_IG_Report_Inventory.xlsx)).
+
 * **Legislative Branch Child Care Availability**: We created an inventory of how many legislative branch employees are on a waitlist for child care as well as an inventory of how many child care spots are available for those employees. ([Last updated 10/11/2018](https://docs.google.com/spreadsheets/d/1Q_Si_UwtFfPeddk-njSkmz2OaM5v7hgysXfkDU0md8o/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Child_Care_Waitlists.xlsx)).
 
 ## Select Committee on the Modernization of Congress:
