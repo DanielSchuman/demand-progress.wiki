@@ -1,10 +1,9 @@
 This is a repository of data sets created by the Demand Progress open government team. 
 
 ## Appropriations
-* **302 (b) allocations, 2007-present**: Discretionary spending funds are divided among the 12 appropriations subcommittees; these allocations are known as 302 (b) allocation. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/302b_Allocations_Updated_2020-08-14.xlsx)). [Last updated 8/14/2020]
+* **302 (b) allocations, 2007-present**: Discretionary spending funds are divided among the 12 appropriations subcommittees; these allocations are known as 302 (b) allocation. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/302b_Allocations_Updated_2020-08-14.xlsx)). _Last updated 8/14/2020_.
 
-* **House and Senate Appropriations, 1994-present**: Line by line breakdown of how legislative branch appropriations are divided up among the legislative branch agencies, committee staff, and personal staff. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_and_Senate_Appropriations_FY_1994_to_present.xlsx)). [Last updated 8/14/2020]
-_note_: Values do not include supplemental appropriations.
+* **House and Senate Appropriations, 1994-present**: Line by line breakdown of how legislative branch appropriations are divided up among the legislative branch agencies, committee staff, and personal staff. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_and_Senate_Appropriations_FY_1994_to_present.xlsx)). _Note: Values do not include supplemental appropriations. Last updated 8/14/2020_.
 
 ### Congressional Committee Allotments
 * **House Committee Allotments, 104th Congress-present**: Appropriators set a spending ceiling for each congressional committee, these are known as committee allotments. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Committee_Allotment_104th_Congress-Present.xlsx)). _Last updated 8/14/2020_.
@@ -20,7 +19,9 @@ _note_: Values do not include supplemental appropriations.
 * **House Bill Inventory, 106th-114th Congresses**: Building on data from GovTrack.us, this data set includes information about every House bill from the 106th to 114th Congresses, including the number of co-sponsors, the bill status, and whether bills are "substantive" or "non-substantive". ([Last updated 09/25/2018](https://docs.google.com/spreadsheets/d/1fyBFZeXCkmLjRyfe8cXn7dBq2M5QZ_6f0Ih1kAvL5kk/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Bills_Inventory_106th_-_114th_Congress.xlsx)).
 
 ## Legislative Branch Agency Data:
-* **Capitol Police Arrest Summary Data December 2018-present and Officer Complaint Data FY 2009-FY 2018**: Each week the USCP post an arrest summary pdf which we convert into a dataset. ([Last updated 05/09/2019](https://docs.google.com/spreadsheets/d/1LvwDA3ELa-GuYP0rOY-QsG4RL3CSMVRt-a_VZ8wVZjw/)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/US_Capitol_Police_Arrest_Summary__Complaint_Data.xlsx)).
+* **Capitol Police Arrest Summary Data December 2018-present** Each week the USCP post an arrest summary pdf which we convert into a dataset. Download the CSV [here](https://s3.amazonaws.com/demandprogress/documents/USCP_First_12_Months_of_Arrest_Summary_Data.csv). _Last Updated January 2020_.
+
+* **Capitol Police Officer Complaint Data FY 2009-FY 2018** Summary statistics are available [here](https://s3.amazonaws.com/demandprogress/documents/US_Capitol_Police_Arrest_Summary__Complaint_Data.xlsx). _Last Updated 8/14/2020_.
 
 * **House Inspector General Reports, 1995-2018**: The House Inspector General (IG) no longer publishes reports online and has removed historical IG reports from its website. We've created an inventory of all the House IG reports we could find from 1995-2018. ([Last updated 11/02/2018](https://docs.google.com/spreadsheets/d/1Ms9hyXC2A-uUPjh5Y0alF0OkQHnND43ZEcxFtslP5ek/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_IG_Report_Inventory.xlsx)).
 
