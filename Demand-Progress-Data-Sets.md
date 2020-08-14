@@ -7,7 +7,7 @@ This is a repository of data sets created by the Demand Progress open government
 _note_: Values do not include supplemental appropriations.
 
 ### Congressional Committee Allotments
-* **House Committee Allotments, 104th Congress-present**: Appropriators set a spending ceiling for each congressional committee, these are known as committee allotments. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Committee_Allotment_104th_Congress-Present.xlsx))._ Last updated 8/14/2020._
+* **House Committee Allotments, 104th Congress-present**: Appropriators set a spending ceiling for each congressional committee, these are known as committee allotments. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Committee_Allotment_104th_Congress-Present.xlsx)). _Last updated 8/14/2020_.
 
 * **Senate Committee Allotments, 104th Congress-present**: Appropriators set a spending ceiling for each congressional committee, these are known as committee allotments. ([Last updated 05/07/2019](https://docs.google.com/spreadsheets/d/1VPsMGjEVzIrjPe5KFC7ZG4ESmWCrlJGf4Q8n3m73LrM/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/Senate_Committee_Allotments_104th_Congress-Present.xlsx)).
 
