@@ -1,12 +1,10 @@
 This is a repository of data sets created by the Demand Progress open government team. 
 
 ## Appropriations
+* **302 (b) allocations, 2007-present**: Discretionary spending funds are divided among the 12 appropriations subcommittees; these allocations are known as 302 (b) allocation. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/302b_Allocations_Updated_2020-08-14.xlsx)). [Last updated 8/14/2020]
 
-* **Demand Progress’s FY 2020 [Requested Appropriations](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf)**
-* **Demand Progress’s FY 2019 [Requested Appropriations](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2019_Appropriations_Requests.pdf)**
-* **302 (b) allocations, 2007-present**: Discretionary spending funds are divided among the 12 appropriations subcommittees; these allocations are known as 302 (b) allocation. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/302b_Data_Updated_2019-11-14.xlsx)). [Last updated 11/13/2019]
-
-* **House and Senate Appropriations, 1994-present**: Line by line breakdown of how legislative branch appropriations are divided up among the legislative branch agencies, committee staff, and personal staff. ([Last updated 05/20/2019](https://docs.google.com/spreadsheets/d/1mybj7yi65pT-lp9ryh2mlZrnZhgWxDFYJpxuCbpb8PI/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_and_Senate_Appropriations_FY_1994_to_present.xlsx)).
+* **House and Senate Appropriations, 1994-present**: Line by line breakdown of how legislative branch appropriations are divided up among the legislative branch agencies, committee staff, and personal staff. Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_and_Senate_Appropriations_FY_1994_to_present.xlsx)). [Last updated 8/14/2020]
+_note_: Values do not include supplemental appropriations.
 
 ### Congressional Committee Allotments
 * **House Committee Allotments, 104th Congress-present**: Appropriators set a spending ceiling for each congressional committee, these are known as committee allotments. ([Last updated 05/07/2019](https://docs.google.com/spreadsheets/d/1m621UdqL2xKldCg6TE7jOt2zw9zarl1ZOF3yNMtPUUY/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_Committee_Allotment_104th_Congress-Present.xlsx)).
