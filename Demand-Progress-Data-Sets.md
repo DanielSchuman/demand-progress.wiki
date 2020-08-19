@@ -21,7 +21,7 @@ This is a repository of data sets created by the Demand Progress open government
 ## Legislative Branch Agency Data:
 * **Capitol Police Arrest Summary Data December 2018-present** Each week the USCP post an arrest summary pdf which we convert into a dataset. Download the CSV [here](https://s3.amazonaws.com/demandprogress/documents/USCP_First_12_Months_of_Arrest_Summary_Data.csv). _Last Updated January 2020_.
 
-* **Capitol Police Officer Complaint Data FY 2009-FY 2018** Summary statistics are available [here](https://s3.amazonaws.com/demandprogress/documents/US_Capitol_Police_Arrest_Summary__Complaint_Data.xlsx). _Last Updated 8/14/2020_.
+* **Capitol Police Officer Complaint Data FY 2009-FY 2018** Summary statistics are available [here](https://s3.amazonaws.com/demandprogress/documents/Capitol_Police_Annual_Statistical_Summary_Report_Data_2009-2019.xlsx). _Last Updated 8/14/2020_.
 
 * **House Inspector General Reports, 1995-2018**: The House Inspector General (IG) no longer publishes reports online and has removed historical IG reports from its website. We've created an inventory of all the House IG reports we could find from 1995-2018. ([Last updated 11/02/2018](https://docs.google.com/spreadsheets/d/1Ms9hyXC2A-uUPjh5Y0alF0OkQHnND43ZEcxFtslP5ek/edit?usp=sharing)) Excel file can be downloaded ([here](https://s3.amazonaws.com/demandprogress/documents/House_IG_Report_Inventory.xlsx)).
 
